@@ -1,5 +1,5 @@
 #MatVPN 
-MatVPN je Maturitní projekt, jedná se o vlatní VPN client, který se pomocí wireguard protokolu připojuje na k sererové části.
+MatVPN je Maturitní projekt, jedná se o vlastní VPN client, který se pomocí wireguard protokolu připojuje na k sererové části.
 V Repozitáři jsou pouze zdrojové soubory určené k nahlédnutí na princip fungování a po stažení nebude aplikace správně fungovat!!!
 
 Serverová část byla hostována na soukromém zařízení, z tohoto důvodu je Veřejná adresa v souborech odstraněna a je ji nutné nastavit. Taky je práce tvořena pro rozhraní: 
